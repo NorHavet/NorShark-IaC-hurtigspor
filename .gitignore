@@ -1,0 +1,45 @@
+# ==================================================
+# GITIGNORE - TERRAFORM OG SIKKERHET
+# ==================================================
+#
+# Formål:
+# Hindre at lokale arbeidsfiler og sensitiv
+# informasjon blir lastet opp til GitHub.
+# ==================================================
+
+# Lokale Terraform-mapper med nedlastede providers.
+**/.terraform/*
+
+# Terraform-state kan inneholde sensitiv informasjon.
+*.tfstate
+*.tfstate.*
+
+# Terraform-planfiler kan inneholde sensitive verdier.
+*.tfplan
+tfplan
+
+# Feillogger fra Terraform.
+crash.log
+crash.*.log
+
+# Lokale konfigurasjonsfiler med hemmeligheter.
+.env
+.env.*
+*.secret.tfvars
+*.secret.auto.tfvars
+
+# Private nøkler og sertifikatfiler.
+*.pem
+*.key
+*.pfx
+
+# Lokale overstyringer av Terraform-konfigurasjonen.
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Lokale Terraform CLI-innstillinger.
+.terraformrc
+terraform.rc
+
